@@ -87,23 +87,6 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#241D29]/60 via-transparent to-transparent" />
               </div>
-
-              {/* Decorative Floating Sage Agasthiyar Emblem */}
-              <div className="absolute -bottom-6 -right-6 sm:bottom-4 sm:right-4 bg-[#241D29]/95 backdrop-blur-md text-[#D9AD67] p-3.5 sm:p-4 rounded-2xl border-2 border-[#D9AD67] shadow-2xl hidden sm:flex items-center gap-3.5 max-w-sm">
-                <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#D9AD67] flex-shrink-0 shadow-lg bg-[#1A151E]">
-                  <Image
-                    src="/images/agasthiyar-munivar.png"
-                    alt="Sage Agasthiyar Munivar"
-                    width={56}
-                    height={56}
-                    className="object-cover object-center w-full h-full"
-                  />
-                </div>
-                <div className="text-xs">
-                  <p className="font-bold text-white font-serif text-sm">Sage Agasthiyar Munivar</p>
-                  <p className="text-[#ECE3D4]/80">Sen-Thamizh Verses & Olaichuvadi Lineage</p>
-                </div>
-              </div>
             </div>
 
             {/* Content Column */}
