@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-plum: #241D29;
+    --color-plum-dark: #1A151E;
+    --color-plum-light: #322A3A;
+    --color-ivory: #F7F0E5;
+    --color-ivory-light: #FAF6EE;
+    --color-ivory-dark: #ECE3D4;
+    --color-gold: #D9AD67;
+    --color-gold-light: #EED49F;
+    --color-gold-dark: #B38840;
+    --color-green: #274A3B;
+    --color-green-dark: #1B342A;
+    --color-green-light: #366350;
+    --color-charcoal: #302B2B;
+    --color-charcoal-muted: #575050;
+    --color-white: #FFFFFF;
+
+    --background: #F7F0E5;
+    --foreground: #241D29;
+  }
+}
+
+/* Custom Tailwind utility classes and theme tokens */
+@theme {
+  --color-plum: #241D29;
+  --color-plum-dark: #1A151E;
+  --color-plum-light: #322A3A;
+  --color-ivory: #F7F0E5;
+  --color-ivory-light: #FAF6EE;
+  --color-ivory-dark: #ECE3D4;
+  --color-gold: #D9AD67;
+  --color-gold-light: #EED49F;
+  --color-gold-dark: #B38840;
+  --color-green: #274A3B;
+  --color-green-dark: #1B342A;
+  --color-green-light: #366350;
+  --color-charcoal: #302B2B;
+  --color-charcoal-muted: #575050;
+
+  --font-serif: "Cinzel", "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Typography Headings */
+h1, h2, h3, .font-serif-heading {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Heritage pattern overlay for subtle background textures */
+.heritage-pattern {
+  background-image: radial-gradient(#D9AD67 0.75px, transparent 0.75px), radial-gradient(#D9AD67 0.75px, #F7F0E5 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  opacity: 0.25;
+}
+
+.heritage-pattern-dark {
+  background-image: radial-gradient(#D9AD67 0.75px, transparent 0.75px), radial-gradient(#D9AD67 0.75px, #241D29 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  opacity: 0.15;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F0E5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9AD67;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B38840;
+}
+
+/* Divine Sacred Logo Animations */
+@keyframes divineHaloSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes divinePulseAura {
+  0%, 100% {
+    transform: scale(0.96);
+    opacity: 0.55;
+    filter: blur(8px);
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.9;
+    filter: blur(12px);
+  }
+}
+
+@keyframes divineFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes divineShimmerSweep {
+  0% {
+    transform: translateX(-160%) skewX(-25deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  35% {
+    transform: translateX(240%) skewX(-25deg);
+    opacity: 0.85;
+  }
+  50%, 100% {
+    transform: translateX(240%) skewX(-25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes divineTwinkle {
+  0%, 100% {
+    transform: scale(0.65) rotate(0deg);
+    opacity: 0.35;
+    filter: drop-shadow(0 0 2px rgba(217, 173, 103, 0.4));
+  }
+  50% {
+    transform: scale(1.25) rotate(45deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 8px rgba(238, 212, 159, 0.95));
+  }
+}
+
+.animate-divine-spin {
+  animation: divineHaloSpin 22s linear infinite;
+}
+
+.animate-divine-spin-fast {
+  animation: divineHaloSpin 10s linear infinite;
+}
+
+.animate-divine-aura {
+  animation: divinePulseAura 3.6s ease-in-out infinite;
+}
+
+.animate-divine-float {
+  animation: divineFloat 4s ease-in-out infinite;
+}
+
+.animate-divine-shimmer {
+  animation: divineShimmerSweep 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-divine-twinkle {
+  animation: divineTwinkle 2.8s ease-in-out infinite;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  .animate-divine-spin,
+  .animate-divine-spin-fast,
+  .animate-divine-aura,
+  .animate-divine-float,
+  .animate-divine-shimmer,
+  .animate-divine-twinkle {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
