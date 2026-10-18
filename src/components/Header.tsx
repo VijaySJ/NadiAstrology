@@ -95,7 +95,7 @@ export function Header() {
           {/* Logo & Brand Identity */}
           <Link
             href="/"
-            className="flex items-center gap-4 sm:gap-6 group relative py-1 focus:outline-none focus:ring-2 focus:ring-[#D9AD67] rounded-lg -ml-1 sm:-ml-2"
+            className="flex items-center gap-4 sm:gap-6 group relative py-1 outline-none focus:outline-none focus:ring-0 active:outline-none active:ring-0 rounded-lg -ml-1 sm:-ml-2"
             aria-label="Agasthiyar Nadi Online Home"
           >
             {/* Animated Logo Medallion Container */}
