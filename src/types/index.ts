@@ -85,3 +85,15 @@ export interface ApiResponse<T = unknown> {
   data?: T;
   errors?: Record<string, string[]>;
 }
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  tamilTitle?: string;
+  category: "Consultation" | "Sacred Traditions" | "Palm-Leaf Archives" | "Temples & Holy Sites";
+  image: string;
+  description: string;
+  featured?: boolean;
+  aspect?: "wide" | "tall" | "standard";
+  year?: string;
+}

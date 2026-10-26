@@ -9,6 +9,15 @@ import {
   Globe,
   ArrowRight,
   BookOpen,
+  Flame,
+  Heart,
+  Briefcase,
+  Coins,
+  HeartPulse,
+  Plane,
+  Scale,
+  ScrollText,
+  Eye,
 } from "lucide-react";
 import { ServiceItem } from "@/types";
 
@@ -20,6 +29,15 @@ const iconMap: Record<string, React.ElementType> = {
   Sun,
   Globe,
   BookOpen,
+  Flame,
+  Heart,
+  Briefcase,
+  Coins,
+  HeartPulse,
+  Plane,
+  Scale,
+  ScrollText,
+  Eye,
 };
 
 interface ServiceCardProps {

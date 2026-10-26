@@ -12,6 +12,7 @@ import {
   ScrollText,
   Sparkles,
   BookOpen,
+  Images,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { HeroSection } from "@/components/HeroSection";
@@ -20,10 +21,12 @@ import { ServiceCard } from "@/components/ServiceCard";
 import { ArticleCard } from "@/components/ArticleCard";
 import { HowItWorksSteps } from "@/components/HowItWorksSteps";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { GalleryView } from "@/components/GalleryView";
 import { servicesData } from "@/content/services";
 import { articlesData } from "@/content/articles";
 import { faqsData } from "@/content/faqs";
 import { testimonialsData } from "@/content/testimonials";
+import { galleryData } from "@/content/gallery";
 import { siteConfig } from "@/lib/config";
 
 export default function HomePage() {
@@ -162,7 +165,7 @@ export default function HomePage() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {servicesData.map((service) => (
+            {servicesData.slice(0, 6).map((service) => (
               <ServiceCard key={service.id} service={service} />
             ))}
           </div>
@@ -172,14 +175,189 @@ export default function HomePage() {
               href="/services"
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-sm font-semibold text-[#241D29] bg-[#D9AD67] hover:bg-[#EED49F] transition-all shadow-md"
             >
-              <span>Explore All Dedicated Services</span>
+              <span>Explore All 19 Dedicated Services & Lineages</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* E. Why Choose Us Section */}
+      {/* D2. The 8 Traditional Nadi Lineages Showcase */}
+      <section className="py-20 lg:py-28 bg-[#FAF6EE] border-t border-[#D9AD67]/20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Sacred Lineages"
+            title="Explore the 8 Traditional Systems of Nadi Astrology"
+            tamilSubtitle="மகரிஷிகளின் திருவாக்குகளும் பாரம்பரிய நாடி வகைகளும்"
+            description="Our archives preserve sacred palm-leaf manuscripts inspired by the foremost Vedic Rishis and Tamil Siddha masters."
+          />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+            {[
+              {
+                title: "Agasthiya Nadi",
+                tamil: "அகத்தியர் நாடி",
+                desc: "Primary revelations by Sage Agasthiyar, father of Tamil Siddha wisdom and comprehensive life guidance.",
+                href: "/services/personalized-nadi-reading",
+                badge: "Primary Lineage",
+              },
+              {
+                title: "Siva Nadi",
+                tamil: "சிவ நாடி",
+                desc: "Divine dialogue between Lord Shiva and Goddess Parvati on soul destiny, karma, and supreme grace.",
+                href: "/services/siva-nadi-astrology",
+                badge: "Divine Dialogue",
+              },
+              {
+                title: "Brigu Nadi",
+                tamil: "பிருகு நாடி",
+                desc: "Cosmic astrological secrets and precise planetary karmic timing inscribed by Maharishi Bhrigu.",
+                href: "/services/brigu-nadi-astrology",
+                badge: "Cosmic Karma",
+              },
+              {
+                title: "Bogar Nadi",
+                tamil: "போகர் நாடி",
+                desc: "Siddha alchemy, herbal health remedies, longevity insights, and spiritual rejuvenation.",
+                href: "/services/bogar-nadi-astrology",
+                badge: "Siddha Healing",
+              },
+              {
+                title: "Kowshika Nadi",
+                tamil: "கௌசிக நாடி",
+                desc: "Incisive predictions by Maharishi Viswamitra for overcoming obstacles, rivals, and legal hurdles.",
+                href: "/services/kowshika-nadi-astrology",
+                badge: "Obstacle Clearing",
+              },
+              {
+                title: "Vashista Nadi",
+                tamil: "வசிஷ்ட நாடி",
+                desc: "Noble royal wisdom, family lineage harmony, and dharmic peace from Brahmarishi Vashista.",
+                href: "/services/vashista-nadi-astrology",
+                badge: "Dharmic Lineage",
+              },
+              {
+                title: "Thulliya Nadi",
+                tamil: "துல்லிய நாடி",
+                desc: "Hyper-accurate micro predictions detailing specific names, dates, ages, and milestone years.",
+                href: "/services/thulliya-nadi-astrology",
+                badge: "Micro Precision",
+              },
+              {
+                title: "Sukshma Nadi",
+                tamil: "சூட்சும நாடி",
+                desc: "Subtle spiritual root-cause analysis revealing unseen energetic blockages and soul remedies.",
+                href: "/services/sukshma-nadi-astrology",
+                badge: "Subtle Wisdom",
+              },
+            ].map((nadi, idx) => (
+              <div
+                key={idx}
+                className="bg-white rounded-2xl p-6 border border-[#D9AD67]/30 hover:border-[#D9AD67] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-3">
+                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#FAF6EE] text-[#B38840] border border-[#D9AD67]/40">
+                      {nadi.badge}
+                    </span>
+                    <Sparkles className="w-3.5 h-3.5 text-[#D9AD67] group-hover:rotate-45 transition-transform" />
+                  </div>
+                  <h3 className="font-serif text-lg font-bold text-[#241D29] group-hover:text-[#B38840] transition-colors">
+                    {nadi.title}
+                  </h3>
+                  <p className="text-xs text-[#B38840] font-medium mt-0.5 mb-2.5">
+                    {nadi.tamil}
+                  </p>
+                  <p className="text-xs text-[#302B2B]/75 leading-relaxed">
+                    {nadi.desc}
+                  </p>
+                </div>
+                <div className="mt-5 pt-3 border-t border-gray-100">
+                  <Link
+                    href={nadi.href}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#B38840] hover:text-[#241D29] transition-colors"
+                  >
+                    <span>Read Full Details</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* 16 Kandams Callout Banner */}
+          <div className="mt-14 bg-gradient-to-r from-[#241D29] via-[#1A151E] to-[#241D29] rounded-3xl p-8 sm:p-10 border border-[#D9AD67]/40 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <span className="px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[#D9AD67]/20 text-[#D9AD67] border border-[#D9AD67]/40">
+                16 Sacred Life Chapters
+              </span>
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold mt-3 text-white">
+                The 16 Kandams of Nadi Astrology
+              </h3>
+              <p className="text-xs sm:text-sm text-[#ECE3D4]/85 leading-relaxed mt-2">
+                Discover how each life domain—marriage (Kalyana), career (Thozhil), wealth (Dhanam),
+                family, health, foreign travel, and karmic remedies (Shanti)—is systematically mapped
+                across 16 dedicated chapters in our archives.
+              </p>
+            </div>
+            <div className="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+              <Link
+                href="/chapters"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-xs sm:text-sm font-semibold text-[#241D29] bg-[#D9AD67] hover:bg-[#EED49F] transition-all shadow-md"
+              >
+                <span>Browse 16 Kandams</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/vaitheeswaran-koil"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-white border border-[#D9AD67]/60 hover:bg-white/10 transition-colors"
+              >
+                <span>Vaitheeswaran Koil Guide</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* E. Sacred Heritage & Palm-Leaf Archives Gallery */}
+      <section className="py-20 lg:py-28 bg-[#FAF6EE] relative overflow-hidden border-t border-[#D9AD67]/20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Sacred Visual Archives"
+            title="Authentic Palm-Leaf & Heritage Gallery"
+            tamilSubtitle="புனித ஓலைச்சுவடிகள் மற்றும் திருக்கோயில் காட்சிக் கூடம்"
+            description="Explore original photographs of centuries-old palm-leaf manuscripts (Olaichuvadi), traditional reading chambers, Shaivite Aadheenam blessings, and the holy shrine of Vaitheeswaran Koil."
+          />
+
+          <div className="mt-10">
+            <GalleryView
+              items={galleryData}
+              limit={6}
+              showFilters={false}
+              enableLightbox={true}
+            />
+          </div>
+
+          <div className="mt-12 text-center flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link
+              href="/gallery"
+              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold text-[#1A151E] bg-[#D9AD67] hover:bg-[#EED49F] transition-all shadow-md"
+            >
+              <Images className="w-4 h-4" />
+              <span>Explore All 12 Sacred Archives in Gallery</span>
+            </Link>
+            <Link
+              href="/book-consultation"
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-full text-xs sm:text-sm font-semibold text-[#241D29] bg-white hover:bg-[#FAF6EE] border border-[#D9AD67]/40 transition-all shadow-sm"
+            >
+              <Calendar className="w-4 h-4 text-[#B38840]" />
+              <span>Book In-Person or Video Reading</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* F. Why Choose Us Section */}
       <section className="py-20 lg:py-28 bg-[#241D29] text-white relative overflow-hidden">
         <div className="absolute inset-0 heritage-pattern-dark pointer-events-none" />
 

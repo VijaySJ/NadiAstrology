@@ -192,6 +192,30 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/chapters"
+                  className="text-white/80 hover:text-[#D9AD67] transition-colors"
+                >
+                  16 Chapters (Kandams)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/vaitheeswaran-koil"
+                  className="text-white/80 hover:text-[#D9AD67] transition-colors"
+                >
+                  Vaitheeswaran Koil Heritage
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/gallery"
+                  className="text-white/80 hover:text-[#D9AD67] transition-colors"
+                >
+                  Sacred Heritage Gallery
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/how-it-works"
                   className="text-white/80 hover:text-[#D9AD67] transition-colors"
                 >
@@ -230,20 +254,29 @@ export function Footer() {
             <h4 className="font-serif text-sm font-semibold tracking-wider uppercase text-[#D9AD67]">
               Consultation Services
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm">
-              {servicesData.map((service) => (
+            <ul className="space-y-2 text-xs sm:text-sm">
+              {servicesData.slice(0, 8).map((service) => (
                 <li key={service.id}>
                   <Link
                     href={`/services/${service.slug}`}
                     className="text-white/80 hover:text-[#D9AD67] transition-colors flex items-center justify-between group"
                   >
-                    <span>{service.title}</span>
+                    <span className="truncate">{service.title}</span>
                     <span className="text-[10px] text-[#D9AD67] opacity-0 group-hover:opacity-100 transition-opacity">
                       →
                     </span>
                   </Link>
                 </li>
               ))}
+              <li className="pt-1.5">
+                <Link
+                  href="/services"
+                  className="text-[#D9AD67] hover:text-[#EED49F] font-semibold text-xs flex items-center gap-1"
+                >
+                  <span>Explore All Services & Nadi Lineages</span>
+                  <span>→</span>
+                </Link>
+              </li>
             </ul>
           </div>
 

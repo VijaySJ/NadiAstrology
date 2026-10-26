@@ -22,23 +22,35 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Agasthiyar Nadi Online — Ancient Wisdom. A Timeless Journey.",
+    default:
+      "Vaitheeswaran Koil Nadi Astrology - Sri Agasthiya Nadi Astrology Center | Agasthiyar Nadi Online",
     template: "%s | Agasthiyar Nadi Online",
   },
-  description: siteConfig.description,
+  description:
+    "Discover authentic hereditary Nadi Astrology and palm leaf reading (Olaichuvadi) in Vaitheeswaran Koil, Tamil Nadu, guided by Guruji Silambarasan. In-person and worldwide online video consultations with bilingual translation.",
   keywords: [
+    "Guruji Silambarasan",
+    "Guruji Silambarasan Nadi Astrology",
+    "Vaitheeswaran Koil Nadi Astrology",
+    "Sri Agasthiya Nadi Astrology Center",
+    "Hereditary Nadi astrologer",
     "Agasthiyar Nadi Online",
-    "Nadi Astrology consultation",
-    "Tamil Nadi Astrology",
-    "Agasthiyar Nadi Astrology",
-    "Online Nadi Astrology consultation",
-    "Traditional palm-leaf astrology",
+    "Tamil palm leaf reading",
     "Olaichuvadi reading",
-    "Vaitheeswaran Koil Nadi",
+    "16 Kandams chapters",
+    "Online Nadi Astrology consultation video call",
+    "Vaitheeswaran Koil temple astrology",
+    "Mayiladuthurai Sirkazhi astrology",
   ],
-  authors: [{ name: "Agasthiyar Nadi Online Heritage Desk" }],
+  authors: [{ name: "Guruji Silambarasan — Sri Agasthiya Nadi Astrology Center" }],
   creator: "Agasthiyar Nadi Online",
   publisher: "Agasthiyar Nadi Online",
+  other: {
+    "geo.region": "IN-TN",
+    "geo.placename": "Vaitheeswaran Koil, Mayiladuthurai, Tamil Nadu",
+    "geo.position": "11.2037;79.7107",
+    ICBM: "11.2037, 79.7107",
+  },
   robots: {
     index: true,
     follow: true,
@@ -57,23 +69,27 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteConfig.url,
-    siteName: siteConfig.name,
-    title: "Agasthiyar Nadi Online — Ancient Palm-Leaf Astrology Consultations",
-    description: siteConfig.description,
+    siteName: "Sri Agasthiya Nadi Astrology Center",
+    title:
+      "Vaitheeswaran Koil Nadi Astrology - Sri Agasthiya Nadi Astrology Center",
+    description:
+      "Authentic hereditary Nadi Astrology and palm leaf reading in Vaitheeswaran Koil, Tamil Nadu. Worldwide online video consultations.",
     images: [
       {
-        url: `${siteConfig.url}/images/hero-temple.jpg`,
+        url: `${siteConfig.url}/images/guruji-hero-panoramic-4k.jpg`,
         width: 1200,
-        height: 630,
-        alt: "Agasthiyar Nadi Online Heritage Temple",
+        height: 675,
+        alt: "Chief Hereditary Nadi Astrologer Guruji reading palm leaf in Vaitheeswaran Koil",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agasthiyar Nadi Online — Ancient Wisdom. A Timeless Journey.",
-    description: siteConfig.description,
-    images: [`${siteConfig.url}/images/hero-temple.jpg`],
+    title:
+      "Vaitheeswaran Koil Nadi Astrology - Sri Agasthiya Nadi Astrology Center",
+    description:
+      "Authentic hereditary Nadi Astrology and palm leaf reading in Vaitheeswaran Koil, Tamil Nadu. Worldwide online video consultations.",
+    images: [`${siteConfig.url}/images/guruji-hero-panoramic-4k.jpg`],
   },
   icons: {
     icon: "/images/agasthiyar-munivar.png",

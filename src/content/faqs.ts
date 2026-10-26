@@ -71,4 +71,46 @@ export const faqsData: FaqItem[] = [
     answer:
       "The palm leaf verses are recited in classical poetic Tamil (Sen-Thamizh) and immediately translated line-by-line into clear English or contemporary spoken Tamil by our experienced readers and bilingual coordinators.",
   },
+  {
+    id: "difference-between-agasthiyar-and-siva-nadi",
+    category: "General",
+    question: "What is the difference between Agasthiyar Nadi and Siva Nadi?",
+    answer:
+      "Agasthiyar Nadi is recorded through the meditative insight (Gnana Drishti) of Sage Agasthiyar, focusing on practical life guidance, career, marriage, and ethical living. Siva Nadi (Siva Sukshma Nadi) is formatted as a celestial dialogue where Lord Shiva directly answers Goddess Parvati's compassionate questions regarding the seeker's past karmas, soul destiny, and divine spiritual remedies.",
+  },
+  {
+    id: "why-vaitheeswaran-koil-nadi-capital",
+    category: "General",
+    question: "Why is Vaitheeswaran Koil known as the capital of Nadi Astrology?",
+    answer:
+      "Vaitheeswaran Koil houses the sacred Sri Vaidyanatha Swamy Temple, where Lord Shiva is worshipped as the Supreme Divine Healer alongside Thaiyalnayagi Ambal carrying the celestial healing oil, and Angaraka (Mars) for Chevaai Dosha remedies. When ancient palm-leaf bundles were preserved from the Saraswathi Mahal Library in Thanjavur centuries ago, hereditary scholarly families settled here to safeguard, index, and decipher these sacred manuscripts.",
+  },
+  {
+    id: "what-are-the-16-kandams",
+    category: "Consultation Process",
+    question: "What are the 16 Kandams in Tamil Nadi Astrology?",
+    answer:
+      "The 16 Kandams are thematic chapters detailing specific domains of life: Chapter 1 (General Overview / Podhu), Chapter 2 (Wealth & Family), Chapter 3 (Siblings & Courage), Chapter 4 (Mother & Property), Chapter 5 (Children), Chapter 6 (Health, Debts & Enemies), Chapter 7 (Marriage / Kalyana), Chapter 8 (Longevity / Ayush), Chapter 9 (Father & Fortune), Chapter 10 (Career / Thozhil), Chapter 11 (Gains / Labha), Chapter 12 (Foreign Travel & Moksha), Chapter 13 (Past Karma & Remedies / Shanti), Chapter 14 (Mantras & Talismans / Deeksha), Chapter 15 (Herbal Medicine / Aushadha), and Chapter 16 (Planetary Periods / Dasa Bhukti).",
+  },
+  {
+    id: "international-online-consultation-nadi",
+    category: "Online Services",
+    question: "Can seekers in the USA, UK, Canada, Australia, or Singapore consult online?",
+    answer:
+      "Yes. Devotees worldwide regularly consult through our dedicated online service. You submit your thumb impression digitally, and our archival readers in Vaitheeswaran Koil trace your physical leaf bundle. The session is conducted live via HD video call (Google Meet or Zoom) across your local time zone with fluent English and Tamil translation, and a full audio recording is provided.",
+  },
+  {
+    id: "birth-chart-needed-for-nadi",
+    category: "Consultation Process",
+    question: "Do I need my exact birth time or horoscope to find my palm leaf?",
+    answer:
+      "No. One of the unique aspects of Nadi Astrology is that you do not need an existing birth horoscope or birth time. Identification is conducted strictly through the dermatoglyphic pattern of your thumbprint (right thumb for men, left thumb for women). The verified palm leaf itself details your birth particulars and planetary placements independently.",
+  },
+  {
+    id: "transparency-in-consultation-fees",
+    category: "Privacy & Booking",
+    question: "How are consultation fees handled and is there complete transparency?",
+    answer:
+      "We maintain absolute fee transparency with no hidden charges, surprise demands, or commercial upselling. You are informed of the consultation and archival search fees in advance. If a matching palm leaf cannot be traced after examining our archives, fees are handled respectfully according to our published cancellation and refund policy.",
+  },
 ];

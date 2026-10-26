@@ -75,30 +75,40 @@ export default function AboutPage() {
       <section className="py-16 lg:py-24 bg-[#F7F0E5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            {/* Archive Image */}
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#D9AD67]/30 bg-[#241D29]">
+            {/* Guruji Heritage Image */}
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#D9AD67]/40 bg-[#1A151E] group">
               <Image
-                src="/images/manuscript-archive.jpg"
-                alt="Traditional Palm-Leaf Manuscript Archive and Study Desk"
+                src="/images/guruji-reading-palm-leaf.jpg"
+                alt="Chief Hereditary Nadi Astrologer Guruji deciphering ancient palm leaves at Vaitheeswaran Koil"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
+                className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 priority
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 text-white">
+                <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-[#D9AD67] text-[#1A151E] shadow-sm">
+                  Guruji Silambarasan • Chief Hereditary Astrologer
+                </span>
+                <p className="font-serif text-sm font-bold mt-1.5 text-white">
+                  Sacred Palm-Leaf Recitation at Vaitheeswaran Koil Sanctum
+                </p>
+              </div>
             </div>
 
             {/* Narrative Text */}
             <div className="space-y-6">
               <span className="text-xs uppercase tracking-widest text-[#B38840] font-semibold">
-                Our Foundation
+                Our Foundation & Stewardship
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#241D29]">
                 Ancient Palm Leaves Preserved with Integrity
               </h2>
               <p className="text-sm sm:text-base text-[#302B2B]/85 leading-relaxed">
+                Led by revered hereditary Nadi astrologer <strong>Guruji Silambarasan</strong>,
                 Agasthiyar Nadi Online was established with a singular vision: to present
                 authentic Tamil Nadi Astrology to seekers worldwide with the highest
-                standards of scholarly accuracy and personal honesty.
+                standards of spiritual reverence, scriptural accuracy, and personal honesty.
               </p>
               <p className="text-sm sm:text-base text-[#302B2B]/85 leading-relaxed">
                 The town of Vaitheeswaran Koil in Mayiladuthurai district, Tamil Nadu, has
